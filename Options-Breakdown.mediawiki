@@ -6,7 +6,7 @@
 |-
 |Mode
 |<code>N/A</code>
-|See [[#mode-toggle|Mode Toggle]]
+|See [[Options-Breakdown#mode-toggle|Mode Toggle]]
 |- 
 ! scope="row" colspan="3" | Wire
 |-
@@ -26,7 +26,7 @@
 |-
 |Slack Mode
 |<code>N/A</code>
-|See [[#slack-toggle|Slack Toggle]]
+|See [[Options-Breakdown#slack-toggle|Slack Toggle]]
 |-
 |Add Range
 |<code>RopeConstraint.Length</code>
